@@ -54,6 +54,10 @@ flowchart LR
 
 教师报告会进一步整理本题难点、共性错误、高分卷特征、零分卷分析和教学建议。
 
+![逐题评分明细](docs/images/Yuejuan-marking-workflow-skill-1.png)
+
+![教师阅卷报告](docs/images/Yuejuan-marking-workflow-skill-2.png)
+
 ## 为什么值得收藏
 
 - 你想让人工智能承担大量重复性主观题判分劳动。
