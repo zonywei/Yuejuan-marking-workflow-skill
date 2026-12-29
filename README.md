@@ -1,5 +1,7 @@
 # 面向教师的人工智能主观题阅卷工作流技能
 
+> **继任标注（2026-12）**：本仓是智学网主观题阅卷的专用前代，已被通用继任者 [k12-ai-grading](https://github.com/zonywei/k12-ai-grading) 取代（全学段学科、在线服务 grading.zonywei.com），后续功能在继任者推进。新用户请用 k12-ai-grading；本仓保留作智学网工作流与示例参考。同作者优化组：[ai-orchestrated-optimization](https://github.com/zonywei/ai-orchestrated-optimization)（通用框架）· [scheduler-project-oss](https://github.com/zonywei/scheduler-project-oss)（排课产品）。
+
 让人工智能承担主观题阅卷里的重复性判分劳动，让教师把精力放在评分标准、边界卷、争议卷和最终把关上。
 
 ```text
